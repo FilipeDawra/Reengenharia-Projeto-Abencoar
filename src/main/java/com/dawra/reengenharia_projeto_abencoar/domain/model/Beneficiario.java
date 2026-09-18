@@ -1,4 +1,4 @@
-package com.dawra.reengenhariaAbencoar.domain.model;
+package com.dawra.reengenharia_projeto_abencoar.domain.model;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.Id;
@@ -21,18 +21,18 @@ import java.time.LocalDate;
 public class Beneficiario {
 
     @Id
-    @NotBlank(message="A matrícula é obrigatório")
+    @NotBlank(message = "A matrícula é obrigatório")
     private String matricula;
 
-    @NotBlank(message="O nome é obrigatório")
+    @NotBlank(message = "O nome é obrigatório")
     private String nome;
 
-    @NotBlank(message="O endereço é obrigatório")
+    @NotBlank(message = "O endereço é obrigatório")
     private String endereco;
 
-    @NotNull(message="O status financeiro é obrigatório")
-    private StatusFinanceiro statusFinanceiro;
+    @NotNull(message = "A data de aniversário é obrigatório")
+    private LocalDate dataAniversario;
 
-    @NotNull(message="A data de nascimento é obrigatório")
-    private LocalDate dataNascimento;
+    @NotNull(message = "O status financeiro é obrigatório")
+    private StatusFinanceiro statusFinanceiro;
 }

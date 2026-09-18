@@ -1,4 +1,4 @@
-package com.dawra.reengenhariaAbencoar.domain.model;
+package com.dawra.reengenharia_projeto_abencoar.domain.model;
 
 public enum StatusFinanceiro {
 
