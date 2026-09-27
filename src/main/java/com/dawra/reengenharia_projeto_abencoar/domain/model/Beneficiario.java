@@ -1,8 +1,6 @@
 package com.dawra.reengenharia_projeto_abencoar.domain.model;
 
-import jakarta.persistence.Entity;
-import jakarta.persistence.Id;
-import jakarta.persistence.Table;
+import jakarta.persistence.*;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;
 import lombok.AllArgsConstructor;
@@ -20,19 +18,29 @@ import java.time.LocalDate;
 @Table(name="beneficiario")
 public class Beneficiario {
 
-    @Id
-    @NotBlank(message = "A matrícula é obrigatório")
+
     private String matricula;
 
-    @NotBlank(message = "O nome é obrigatório")
     private String nome;
 
-    @NotBlank(message = "O endereço é obrigatório")
+    private String cpf;
+
+    private String telefone;
+
+    private String email;
+
+    private String nomeResponsavel;
+
     private String endereco;
 
-    @NotNull(message = "A data de aniversário é obrigatório")
+    @Enumerated(EnumType.STRING)
+    private Periodo periodo;
+
     private LocalDate dataAniversario;
 
-    @NotNull(message = "O status financeiro é obrigatório")
+    @Enumerated(EnumType.STRING)
     private StatusFinanceiro statusFinanceiro;
+
+    @Enumerated(EnumType.STRING)
+    private Unidade unidade;
 }
